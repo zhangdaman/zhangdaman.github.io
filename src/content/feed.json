@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T08:19:36.463Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-30T09:28:28.770Z",
+  "date": "2026-11-30",
   "aihot": {
     "ok": true,
     "items": [
@@ -133,126 +133,127 @@
         "handle": "trq212",
         "name": "Thariq",
         "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
-        "url": "https://x.com/trq212/status/2126714525894533192",
-        "createdAt": "2026-11-28T16:27:10.000Z",
-        "engagement": 6692,
+        "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+        "url": "https://x.com/trq212/status/2127117052590891357",
+        "createdAt": "2026-11-29T19:06:39.000Z",
+        "engagement": 5990,
         "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence. Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer",
+        "url": "https://x.com/rauchg/status/2127185069630713936",
+        "createdAt": "2026-11-29T23:36:56.000Z",
+        "engagement": 1464,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y https://t.co/HWL45yx8WB",
+        "url": "https://x.com/rauchg/status/2127116788391616847",
+        "createdAt": "2026-11-29T19:05:36.000Z",
+        "engagement": 1009,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
       },
       {
         "handle": "amasad",
         "name": "Amjad Masad",
         "bio": "ceo @replit. civilizationist",
-        "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad. I hope this is some weird artifact of safety training and not some intentional design decision. https://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6j",
-        "url": "https://x.com/amasad/status/2126732153560170710",
-        "createdAt": "2026-11-28T17:37:12.000Z",
-        "engagement": 6408,
+        "text": "The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly ",
+        "url": "https://x.com/amasad/status/2127126504438214988",
+        "createdAt": "2026-11-29T19:44:13.000Z",
+        "engagement": 953,
         "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
-        "handle": "trq212",
-        "name": "Thariq",
-        "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.",
-        "url": "https://x.com/trq212/status/2126714527873991069",
-        "createdAt": "2026-11-28T16:27:10.000Z",
-        "engagement": 738,
-        "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
-      },
-      {
-        "handle": "trq212",
-        "name": "Thariq",
-        "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "I think this is going to be especially true of outcomes. e.g. \"make a billion dollar saas company, make no mistakes\" the AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense.",
-        "url": "https://x.com/trq212/status/2126714529098658114",
-        "createdAt": "2026-11-28T16:27:10.000Z",
-        "engagement": 623,
-        "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
+        "handle": "amasad",
+        "name": "Amjad Masad",
+        "bio": "ceo @replit. civilizationist",
+        "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. Woke 2.0: https://t.co/gmK7LacAbp",
+        "url": "https://x.com/amasad/status/2127190298052968806",
+        "createdAt": "2026-11-29T23:57:42.000Z",
+        "engagement": 503,
+        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
         "handle": "levie",
         "name": "Aaron Levie",
         "bio": "ceo @box - your business lives in content. unleash it with AI",
-        "text": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace. Once models are either better AI researchers t",
-        "url": "https://x.com/levie/status/2126799282208710821",
-        "createdAt": "2026-11-28T22:03:57.000Z",
-        "engagement": 363,
+        "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way. Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all b",
+        "url": "https://x.com/levie/status/2127123010494865813",
+        "createdAt": "2026-11-29T19:30:20.000Z",
+        "engagement": 474,
         "textZh": "进入 AI agent 时代，核心问题来了：当你和竞争对手用的是同一批 AI 模型，竞争优势从哪来？那些能把内部积累的知识、数据资产和行业特定工作流真正接入 AI 的公司，才能保持领先。自建技术栈还是用最好的外部工具，是一个关键变量。但核心是：企业必须找到方式，长期守住自己独特数据、流程和专业经验所创造的价值。我们在 Box 越来越清楚地看到这一点——客户希望把机构知识发挥出来，同时保留随时接入任意 AI 模型的灵活性。这会成为未来企业战略的核心原则。"
-      },
-      {
-        "handle": "nikunj",
-        "name": "Nikunj Kothari",
-        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlas",
-        "text": "Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 https://t.co/qhpApVDaLU",
-        "url": "https://x.com/nikunj/status/2126703532082639356",
-        "createdAt": "2026-11-28T15:43:28.000Z",
-        "engagement": 354,
-        "textZh": "你只需要买入 237 号公路沿线几乎每家上市公司，就能实现改变命运的财富积累。"
-      },
-      {
-        "handle": "petergyang",
-        "name": "Peter Yang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
-        "text": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build. Selling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses). I think ther",
-        "url": "https://x.com/petergyang/status/2126744236087468258",
-        "createdAt": "2026-11-28T18:25:13.000Z",
-        "engagement": 276,
-        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
       },
       {
         "handle": "garrytan",
         "name": "Garry Tan",
         "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "YC is already this ✌️ https://t.co/PwsIEeQLBf",
-        "url": "https://x.com/garrytan/status/2126917621669101575",
-        "createdAt": "2026-11-29T05:54:11.000Z",
-        "engagement": 74,
+        "text": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
+        "url": "https://x.com/garrytan/status/2127257333114036375",
+        "createdAt": "2026-11-30T04:24:05.000Z",
+        "engagement": 426,
         "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       },
       {
-        "handle": "thenanyu",
-        "name": "Nan Yu",
-        "bio": "codex @openai. prev @linear",
-        "text": "A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD",
-        "url": "https://x.com/thenanyu/status/2126814733441589457",
-        "createdAt": "2026-11-28T23:05:21.000Z",
-        "engagement": 70
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "You can just find planets now The era of the gentleman scientist is here https://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
+        "url": "https://x.com/garrytan/status/2127035767616876652",
+        "createdAt": "2026-11-29T13:43:40.000Z",
+        "engagement": 414,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       },
       {
-        "handle": "mattturck",
-        "name": "Matt Turck",
-        "bio": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-        "text": "Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways. Let’s go. https://t.co/W0pvx2aVma",
-        "url": "https://x.com/mattturck/status/2126711130697703808",
-        "createdAt": "2026-11-28T16:13:40.000Z",
-        "engagement": 67,
-        "textZh": "CEO：「我们现在已经有数以万计的 AI agent 在大规模生产环境跑着。」\nCTO：[图]"
+        "handle": "petergyang",
+        "name": "Peter Yang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
+        "text": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
+        "url": "https://x.com/petergyang/status/2127103998767579172",
+        "createdAt": "2026-11-29T18:14:47.000Z",
+        "engagement": 381,
+        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
       },
       {
-        "handle": "thenanyu",
-        "name": "Nan Yu",
-        "bio": "codex @openai. prev @linear",
-        "text": "Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. It was good once during @nikitabier's reign but sadly that time has ended",
-        "url": "https://x.com/thenanyu/status/2126838891537944830",
-        "createdAt": "2026-11-29T00:41:21.000Z",
-        "engagement": 53
+        "handle": "zarazhangrui",
+        "name": "Zara Zhang",
+        "bio": "Builder. Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w G",
+        "text": "Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having a great environment/lighting to film in - you think it requires professional equipment that you don’",
+        "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+        "createdAt": "2026-11-29T17:21:36.000Z",
+        "engagement": 280
       },
       {
         "handle": "swyx",
         "name": "Swyx",
         "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @sm",
-        "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. a simple intuitio",
-        "url": "https://x.com/swyx/status/2126892227586863557",
-        "createdAt": "2026-11-29T04:13:17.000Z",
-        "engagement": 48,
+        "text": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+        "url": "https://x.com/swyx/status/2127227032551792874",
+        "createdAt": "2026-11-30T02:23:41.000Z",
+        "engagement": 89,
         "textZh": "标题低估了这个内容——这期 @workos 的分享表现很好，是好几周来第一个真正能挑战 @mattpocockuk 的。团队正在做 A/B 测试。"
+      },
+      {
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "Hats off to the Gemini model training team to be sure Neon is special",
+        "url": "https://x.com/garrytan/status/2127259402340389114",
+        "createdAt": "2026-11-30T04:32:18.000Z",
+        "engagement": 62,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       }
     ],
     "podcast": {
-      "name": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
-      "publishedAt": "2026-11-26T22:44:44.000Z"
+      "name": "No Priors",
+      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+      "publishedAt": "2026-11-19T11:44:00.000Z"
     }
   },
   "builderpulse": {
@@ -277,6 +278,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2026-11-30",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-11-29",
       "aihotCount": 15,
@@ -309,12 +316,6 @@
     },
     {
       "date": "2026-11-24",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-11-23",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
