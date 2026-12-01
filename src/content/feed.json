@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T09:28:28.770Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T17:01:35.189Z",
+  "date": "2026-12-02",
   "aihot": {
     "ok": true,
     "items": [
@@ -130,130 +130,129 @@
     "ok": true,
     "items": [
       {
-        "handle": "trq212",
-        "name": "Thariq",
-        "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
-        "url": "https://x.com/trq212/status/2127117052590891357",
-        "createdAt": "2026-11-29T19:06:39.000Z",
-        "engagement": 5990,
-        "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great. I'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. http",
+        "url": "https://x.com/sama/status/2127481816756216165",
+        "createdAt": "2026-11-30T19:16:06.000Z",
+        "engagement": 21710,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence. Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer",
-        "url": "https://x.com/rauchg/status/2127185069630713936",
-        "createdAt": "2026-11-29T23:36:56.000Z",
-        "engagement": 1464,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+        "url": "https://x.com/sama/status/2127482054468386835",
+        "createdAt": "2026-11-30T19:17:03.000Z",
+        "engagement": 16199,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y https://t.co/HWL45yx8WB",
-        "url": "https://x.com/rauchg/status/2127116788391616847",
-        "createdAt": "2026-11-29T19:05:36.000Z",
-        "engagement": 1009,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow. We need this because we must ensure that people remain in control of the future. AI systems vas",
+        "url": "https://x.com/sama/status/2127475421830852976",
+        "createdAt": "2026-11-30T18:50:41.000Z",
+        "engagement": 11238,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
-        "handle": "amasad",
-        "name": "Amjad Masad",
-        "bio": "ceo @replit. civilizationist",
-        "text": "The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly ",
-        "url": "https://x.com/amasad/status/2127126504438214988",
-        "createdAt": "2026-11-29T19:44:13.000Z",
-        "engagement": 953,
-        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "Projects are now in beta on Team and Enterprise plans. Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+        "url": "https://x.com/claudeai/status/2127510153205608636",
+        "createdAt": "2026-11-30T21:08:42.000Z",
+        "engagement": 7056
       },
       {
-        "handle": "amasad",
-        "name": "Amjad Masad",
-        "bio": "ceo @replit. civilizationist",
-        "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. Woke 2.0: https://t.co/gmK7LacAbp",
-        "url": "https://x.com/amasad/status/2127190298052968806",
-        "createdAt": "2026-11-29T23:57:42.000Z",
-        "engagement": 503,
-        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+        "handle": "steipete",
+        "name": "Peter Steinberger",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster t",
+        "text": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+        "url": "https://x.com/steipete/status/2127518604203864384",
+        "createdAt": "2026-11-30T21:42:17.000Z",
+        "engagement": 5739,
+        "textZh": "我让 Codex 在我分心、需要我解除 block 时主动找我——偶尔就会听到它在跟我说话，感觉太酷了。比如发版流程涉及 npm 且被 1Password 锁着，它就会来找我。"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "Should we rebrand Codex to Cursor",
+        "url": "https://x.com/thsottiaux/status/2127632122823549130",
+        "createdAt": "2026-12-01T05:13:22.000Z",
+        "engagement": 5035,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "createdAt": "2026-12-01T06:13:50.000Z",
+        "engagement": 2803,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "steipete",
+        "name": "Peter Steinberger",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster t",
+        "text": "I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time. Been fun tho. https://t.co/wHWWmXuw57",
+        "url": "https://x.com/steipete/status/2127601591977164996",
+        "createdAt": "2026-12-01T03:12:03.000Z",
+        "engagement": 2424,
+        "textZh": "我让 Codex 在我分心、需要我解除 block 时主动找我——偶尔就会听到它在跟我说话，感觉太酷了。比如发版流程涉及 npm 且被 1Password 锁着，它就会来找我。"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc",
+        "url": "https://x.com/thsottiaux/status/2127630384460668973",
+        "createdAt": "2026-12-01T05:06:27.000Z",
+        "engagement": 1849,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "danshipper",
+        "name": "Dan Shipper",
+        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+        "text": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer @lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started: https://t.co/sVyHieKkkM https://t.co/l",
+        "url": "https://x.com/danshipper/status/2127477880775164332",
+        "createdAt": "2026-11-30T19:00:28.000Z",
+        "engagement": 383,
+        "textZh": "你不用每周七天连轴转——让一群 Codex 一直跑着 /goal 就行了。不过你大概还是会想这么干。"
       },
       {
         "handle": "levie",
         "name": "Aaron Levie",
         "bio": "ceo @box - your business lives in content. unleash it with AI",
-        "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way. Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all b",
-        "url": "https://x.com/levie/status/2127123010494865813",
-        "createdAt": "2026-11-29T19:30:20.000Z",
-        "engagement": 474,
+        "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.” The Internet survives another day. https://t.co/NglagGun0i",
+        "url": "https://x.com/levie/status/2127539948891050155",
+        "createdAt": "2026-11-30T23:07:06.000Z",
+        "engagement": 330,
         "textZh": "进入 AI agent 时代，核心问题来了：当你和竞争对手用的是同一批 AI 模型，竞争优势从哪来？那些能把内部积累的知识、数据资产和行业特定工作流真正接入 AI 的公司，才能保持领先。自建技术栈还是用最好的外部工具，是一个关键变量。但核心是：企业必须找到方式，长期守住自己独特数据、流程和专业经验所创造的价值。我们在 Box 越来越清楚地看到这一点——客户希望把机构知识发挥出来，同时保留随时接入任意 AI 模型的灵活性。这会成为未来企业战略的核心原则。"
       },
       {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
-        "url": "https://x.com/garrytan/status/2127257333114036375",
-        "createdAt": "2026-11-30T04:24:05.000Z",
-        "engagement": 426,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
-      },
-      {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "You can just find planets now The era of the gentleman scientist is here https://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
-        "url": "https://x.com/garrytan/status/2127035767616876652",
-        "createdAt": "2026-11-29T13:43:40.000Z",
-        "engagement": 414,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
-      },
-      {
-        "handle": "petergyang",
-        "name": "Peter Yang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
-        "text": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
-        "url": "https://x.com/petergyang/status/2127103998767579172",
-        "createdAt": "2026-11-29T18:14:47.000Z",
-        "engagement": 381,
-        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
-      },
-      {
-        "handle": "zarazhangrui",
-        "name": "Zara Zhang",
-        "bio": "Builder. Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w G",
-        "text": "Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious about how you look on camera - you’re worried about not having a great environment/lighting to film in - you think it requires professional equipment that you don’",
-        "url": "https://x.com/zarazhangrui/status/2127090614806393265",
-        "createdAt": "2026-11-29T17:21:36.000Z",
-        "engagement": 280
-      },
-      {
-        "handle": "swyx",
-        "name": "Swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @sm",
-        "text": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
-        "url": "https://x.com/swyx/status/2127227032551792874",
-        "createdAt": "2026-11-30T02:23:41.000Z",
-        "engagement": 89,
-        "textZh": "标题低估了这个内容——这期 @workos 的分享表现很好，是好几周来第一个真正能挑战 @mattpocockuk 的。团队正在做 A/B 测试。"
-      },
-      {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "Hats off to the Gemini model training team to be sure Neon is special",
-        "url": "https://x.com/garrytan/status/2127259402340389114",
-        "createdAt": "2026-11-30T04:32:18.000Z",
-        "engagement": 62,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "Admins decide whether it's on for their organization. Read more: https://t.co/m4s3KQ2Oiw",
+        "url": "https://x.com/claudeai/status/2127510156435169708",
+        "createdAt": "2026-11-30T21:08:43.000Z",
+        "engagement": 187
       }
     ],
     "podcast": {
-      "name": "No Priors",
-      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
-      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
-      "publishedAt": "2026-11-19T11:44:00.000Z"
+      "name": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "publishedAt": "2026-11-30T18:51:36.000Z"
     }
   },
   "builderpulse": {
@@ -278,6 +277,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2026-12-02",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-11-30",
       "aihotCount": 15,
@@ -310,12 +315,6 @@
     },
     {
       "date": "2026-11-25",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-11-24",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
