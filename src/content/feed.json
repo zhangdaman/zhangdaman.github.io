@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T11:39:48.875Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T12:21:29.581Z",
+  "date": "2026-12-09",
   "aihot": {
     "ok": true,
     "items": [
@@ -130,126 +130,128 @@
     "ok": true,
     "items": [
       {
-        "handle": "joshwoodward",
-        "name": "Josh Woodward",
-        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
-        "url": "https://x.com/joshwoodward/status/2129985085416042684",
-        "createdAt": "2026-12-07T17:03:12.000Z",
-        "engagement": 2030
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved. Available on all Claude plans in the US. https://t.co/IdN5oWy7hC",
+        "url": "https://x.com/claudeai/status/2130290328305565878",
+        "createdAt": "2026-12-08T13:16:07.000Z",
+        "engagement": 13224
       },
       {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph",
-        "url": "https://x.com/rauchg/status/2129983256737259716",
-        "createdAt": "2026-12-07T16:55:56.000Z",
-        "engagement": 1112,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
-      },
-      {
-        "handle": "petergyang",
-        "name": "Peter Yang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
-        "text": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.",
-        "url": "https://x.com/petergyang/status/2130132842059534504",
-        "createdAt": "2026-12-08T02:50:20.000Z",
-        "engagement": 1098,
-        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
-      },
-      {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "I was going to post a “request for startups” for agents that build autonomous companies. But they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt",
-        "url": "https://x.com/rauchg/status/2130009338416951585",
-        "createdAt": "2026-12-07T18:39:34.000Z",
-        "engagement": 917,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
-      },
-      {
-        "handle": "GoogleLabs",
-        "name": "Google Labs",
-        "bio": "Google’s home for our latest AI tools and experiments.",
-        "text": "Turn your camera roll into promotional videos for your business 🤯 Starting today, Pomelli is adding THREE new video formats: —Multi-scene promo videos —Highlight reels —Hands-on product demos Try it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL",
-        "url": "https://x.com/GoogleLabs/status/2129999575306187070",
-        "createdAt": "2026-12-07T18:00:46.000Z",
-        "engagement": 872
-      },
-      {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "AI has real world benefits and we are seeing it in healthcare now Just scratching the surface https://t.co/TEif4FERvP",
-        "url": "https://x.com/garrytan/status/2129937329930518559",
-        "createdAt": "2026-12-07T13:53:26.000Z",
-        "engagement": 454,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
-      },
-      {
-        "handle": "ryolu_",
-        "name": "Ryo Lu",
-        "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone ca",
-        "text": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance watch on YouTube: https://t.co/zjROql0yTn",
-        "url": "https://x.com/ryolu_/status/2129929845006303729",
-        "createdAt": "2026-12-07T13:23:41.000Z",
-        "engagement": 383
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "Someone said \"big\" on slack, and I agree",
+        "url": "https://x.com/thsottiaux/status/2130209164953841732",
+        "createdAt": "2026-12-08T07:53:36.000Z",
+        "engagement": 6552,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
       },
       {
         "handle": "amasad",
         "name": "Amjad Masad",
         "bio": "ceo @replit. civilizationist",
-        "text": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover. Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.” It only t",
-        "url": "https://x.com/amasad/status/2129955003079250084",
-        "createdAt": "2026-12-07T15:03:40.000Z",
-        "engagement": 373,
+        "text": "The Mechanical Turk https://t.co/L3ww2hKxOM https://t.co/TmdHB4LnIJ",
+        "url": "https://x.com/amasad/status/2130353443886035236",
+        "createdAt": "2026-12-08T17:26:55.000Z",
+        "engagement": 2399,
         "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
-        "handle": "ryolu_",
-        "name": "Ryo Lu",
-        "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone ca",
-        "text": "how about high density UI… on a phone? ryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo",
-        "url": "https://x.com/ryolu_/status/2129983077518922230",
-        "createdAt": "2026-12-07T16:55:13.000Z",
-        "engagement": 303
+        "handle": "amasad",
+        "name": "Amjad Masad",
+        "bio": "ceo @replit. civilizationist",
+        "text": "“Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of honor for a select group of computer science students. From about May of this year, instead of the usual trickle, Knuth ",
+        "url": "https://x.com/amasad/status/2130330124990222784",
+        "createdAt": "2026-12-08T15:54:16.000Z",
+        "engagement": 575,
+        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "AI means if you can talk, you can build https://t.co/me2vJrhTih https://t.co/jzFf5nuE4R",
-        "url": "https://x.com/garrytan/status/2130125584378528197",
-        "createdAt": "2026-12-08T02:21:29.000Z",
-        "engagement": 268,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
-      },
-      {
-        "handle": "joshwoodward",
-        "name": "Josh Woodward",
-        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ",
-        "url": "https://x.com/joshwoodward/status/2130022205451026576",
-        "createdAt": "2026-12-07T19:30:42.000Z",
-        "engagement": 210
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, Stripe, and Square. Learn more: https://t.co/LQosBtzEiv",
+        "url": "https://x.com/claudeai/status/2130290330486337765",
+        "createdAt": "2026-12-08T13:16:08.000Z",
+        "engagement": 477
       },
       {
         "handle": "rauchg",
         "name": "Guillermo Rauch",
         "bio": "@vercel CEO",
-        "text": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
-        "url": "https://x.com/rauchg/status/2130002505111400901",
-        "createdAt": "2026-12-07T18:12:25.000Z",
-        "engagement": 180,
+        "text": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come.",
+        "url": "https://x.com/rauchg/status/2130417230668325326",
+        "createdAt": "2026-12-08T21:40:23.000Z",
+        "engagement": 471,
         "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government https://t.co/AXgEgIFCxJ",
+        "url": "https://x.com/garrytan/status/2130340826526220606",
+        "createdAt": "2026-12-08T16:36:47.000Z",
+        "engagement": 390,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "Kimi mogged Kimi https://t.co/XehhNugCez",
+        "url": "https://x.com/rauchg/status/2130362496536260747",
+        "createdAt": "2026-12-08T18:02:54.000Z",
+        "engagement": 302,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "My favorite magic word to my agents these days is “skillify” If I want the agent to do something better, it will remember it in its skill file and just do it like that from now on In-context learning is the most underrated thing any plain user of AI can use 1000x more https://t.c",
+        "url": "https://x.com/garrytan/status/2130360804856004849",
+        "createdAt": "2026-12-08T17:56:10.000Z",
+        "engagement": 287,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
+      },
+      {
+        "handle": "amasad",
+        "name": "Amjad Masad",
+        "bio": "ceo @replit. civilizationist",
+        "text": "Archives from the singularity: https://t.co/9hW0Sx0VPS",
+        "url": "https://x.com/amasad/status/2130539216480391326",
+        "createdAt": "2026-12-09T05:45:07.000Z",
+        "engagement": 279,
+        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+      },
+      {
+        "handle": "petergyang",
+        "name": "Peter Yang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
+        "text": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream. As a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death. But Jacky had dreams of his",
+        "url": "https://x.com/petergyang/status/2130488033212596679",
+        "createdAt": "2026-12-09T02:21:44.000Z",
+        "engagement": 274,
+        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
+      },
+      {
+        "handle": "joshwoodward",
+        "name": "Josh Woodward",
+        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+        "text": "An image experience made by people who make images https://t.co/IafxnBqkKV",
+        "url": "https://x.com/joshwoodward/status/2130430619574542407",
+        "createdAt": "2026-12-08T22:33:35.000Z",
+        "engagement": 194
       }
     ],
     "podcast": {
       "name": "Latent Space",
-      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
-      "publishedAt": "2026-12-07T22:44:03.000Z"
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "publishedAt": "2026-12-08T16:00:00.000Z"
     }
   },
   "builderpulse": {
@@ -274,6 +276,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2026-12-09",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-12-08",
       "aihotCount": 15,
@@ -306,12 +314,6 @@
     },
     {
       "date": "2026-12-03",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-12-02",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
