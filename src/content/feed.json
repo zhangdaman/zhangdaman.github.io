@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:05:37.413Z",
+  "generatedAt": "2026-12-12T15:21:49.227Z",
   "date": "2026-12-12",
   "aihot": {
     "ok": true,
@@ -133,122 +133,127 @@
         "handle": "thsottiaux",
         "name": "Thibault Sottiaux",
         "bio": "Codex & ChatGPT @OpenAI",
-        "text": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
-        "url": "https://x.com/thsottiaux/status/2131156698006159392",
-        "createdAt": "2026-12-10T22:38:46.000Z",
-        "engagement": 2860,
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "createdAt": "2026-12-11T21:00:18.000Z",
+        "engagement": 17884,
         "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
       },
       {
-        "handle": "amasad",
-        "name": "Amjad Masad",
-        "bio": "ceo @replit. civilizationist",
-        "text": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face. COME AND TRACE IT. https://t.co/dZoUmMd8id",
-        "url": "https://x.com/amasad/status/2131109776130252818",
-        "createdAt": "2026-12-10T19:32:19.000Z",
-        "engagement": 2136,
-        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
-      },
-      {
-        "handle": "bcherny",
-        "name": "Boris Cherny",
-        "bio": "Claude @anthropicai",
-        "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer. Rea",
-        "url": "https://x.com/bcherny/status/2131105499487887415",
-        "createdAt": "2026-12-10T19:15:19.000Z",
-        "engagement": 1934
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "GPT-5.2 launched a year ago today 🫡",
+        "url": "https://x.com/sama/status/2131569901655429287",
+        "createdAt": "2026-12-12T02:00:41.000Z",
+        "engagement": 8038,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
         "handle": "thsottiaux",
         "name": "Thibault Sottiaux",
         "bio": "Codex & ChatGPT @OpenAI",
-        "text": "What else should we improvel? https://t.co/KntPA2mMe7",
-        "url": "https://x.com/thsottiaux/status/2131157105940038072",
-        "createdAt": "2026-12-10T22:40:23.000Z",
-        "engagement": 1920,
+        "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "createdAt": "2026-12-12T04:09:55.000Z",
+        "engagement": 6468,
         "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "i love to see this https://t.co/RRkc0cm1sl",
+        "url": "https://x.com/sama/status/2131546209353634026",
+        "createdAt": "2026-12-12T00:26:33.000Z",
+        "engagement": 3753,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "GPT-6.3 Astra answers well to time-based constraints. Try telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+        "url": "https://x.com/thsottiaux/status/2131634402371518654",
+        "createdAt": "2026-12-12T06:17:00.000Z",
+        "engagement": 1513,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "mattturck",
+        "name": "Matt Turck",
+        "bio": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+        "text": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+        "url": "https://x.com/mattturck/status/2131484834409111726",
+        "createdAt": "2026-12-11T20:22:40.000Z",
+        "engagement": 1229,
+        "textZh": "CEO：「我们现在已经有数以万计的 AI agent 在大规模生产环境跑着。」\nCTO：[图]"
+      },
+      {
+        "handle": "steipete",
+        "name": "Peter Steinberger",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster t",
+        "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+        "url": "https://x.com/steipete/status/2131510053069087090",
+        "createdAt": "2026-12-11T22:02:52.000Z",
+        "engagement": 1220,
+        "textZh": "我让 Codex 在我分心、需要我解除 block 时主动找我——偶尔就会听到它在跟我说话，感觉太酷了。比如发版流程涉及 npm 且被 1Password 锁着，它就会来找我。"
+      },
+      {
+        "handle": "trq212",
+        "name": "Thariq",
+        "bio": "at your service @openai, formerly Claude Code @anthropicai",
+        "text": "you have to start somewhere https://t.co/YCq4EknZi1",
+        "url": "https://x.com/trq212/status/2131588023511032238",
+        "createdAt": "2026-12-12T03:12:42.000Z",
+        "engagement": 676,
+        "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
+      },
+      {
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "check out its wave simulation lol https://t.co/B9xYkTdpug",
+        "url": "https://x.com/sama/status/2131570395572842785",
+        "createdAt": "2026-12-12T02:02:39.000Z",
+        "engagement": 601,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
+      },
+      {
+        "handle": "alexalbert__",
+        "name": "Alex Albert",
+        "bio": "Research @AnthropicAI",
+        "text": "They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6",
+        "url": "https://x.com/alexalbert__/status/2131429731061146017",
+        "createdAt": "2026-12-11T16:43:42.000Z",
+        "engagement": 466
       },
       {
         "handle": "rauchg",
         "name": "Guillermo Rauch",
         "bio": "@vercel CEO",
-        "text": "We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”",
-        "url": "https://x.com/rauchg/status/2131026567585521758",
-        "createdAt": "2026-12-10T14:01:40.000Z",
-        "engagement": 1736,
+        "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+        "url": "https://x.com/rauchg/status/2131440812827525386",
+        "createdAt": "2026-12-11T17:27:44.000Z",
+        "engagement": 436,
         "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
       },
       {
-        "handle": "thenanyu",
-        "name": "Nan Yu",
-        "bio": "codex @openai. prev @linear",
-        "text": "product manager https://t.co/mipmcMw4ux",
-        "url": "https://x.com/thenanyu/status/2131187733632803158",
-        "createdAt": "2026-12-11T00:42:05.000Z",
-        "engagement": 1198
-      },
-      {
-        "handle": "claudeai",
-        "name": "Claude",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking. It's still designed to ask for your approval before higher-risk actions like payments and deletions. https:/",
-        "url": "https://x.com/claudeai/status/2131090975585914994",
-        "createdAt": "2026-12-10T18:17:36.000Z",
-        "engagement": 915
-      },
-      {
-        "handle": "claudeai",
-        "name": "Claude",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next. Get the app: https://t.co/kNwzHHeqCg Read more: https://t.co/Y2v5T3fI9o",
-        "url": "https://x.com/claudeai/status/2131090980371575010",
-        "createdAt": "2026-12-10T18:17:38.000Z",
-        "engagement": 908
-      },
-      {
-        "handle": "claudeai",
-        "name": "Claude",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
-        "url": "https://x.com/claudeai/status/2131090978971033981",
-        "createdAt": "2026-12-10T18:17:37.000Z",
-        "engagement": 615
-      },
-      {
-        "handle": "levie",
-        "name": "Aaron Levie",
-        "bio": "ceo @box - your business lives in content. unleash it with AI",
-        "text": "Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies. Implementing AI in enterprises is often hard enough due ",
-        "url": "https://x.com/levie/status/2130921538115469704",
-        "createdAt": "2026-12-10T07:04:19.000Z",
-        "engagement": 567,
-        "textZh": "进入 AI agent 时代，核心问题来了：当你和竞争对手用的是同一批 AI 模型，竞争优势从哪来？那些能把内部积累的知识、数据资产和行业特定工作流真正接入 AI 的公司，才能保持领先。自建技术栈还是用最好的外部工具，是一个关键变量。但核心是：企业必须找到方式，长期守住自己独特数据、流程和专业经验所创造的价值。我们在 Box 越来越清楚地看到这一点——客户希望把机构知识发挥出来，同时保留随时接入任意 AI 模型的灵活性。这会成为未来企业战略的核心原则。"
-      },
-      {
-        "handle": "garrytan",
-        "name": "Garry Tan",
-        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
-        "text": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
-        "url": "https://x.com/garrytan/status/2131100120309694571",
-        "createdAt": "2026-12-10T18:53:57.000Z",
-        "engagement": 403,
-        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
-      },
-      {
-        "handle": "joshwoodward",
-        "name": "Josh Woodward",
-        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB",
-        "url": "https://x.com/joshwoodward/status/2131074439009947711",
-        "createdAt": "2026-12-10T17:11:54.000Z",
-        "engagement": 362
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp; Dalian University. https://t.co/FhpF4YRGre Absolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser.",
+        "url": "https://x.com/rauchg/status/2131560563985756662",
+        "createdAt": "2026-12-12T01:23:35.000Z",
+        "engagement": 396,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
       }
     ],
     "podcast": {
-      "name": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
-      "publishedAt": "2026-12-10T21:51:50.000Z"
+      "name": "The MAD Podcast with Matt Turck",
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-10T12:30:00.000Z"
     }
   },
   "builderpulse": {
