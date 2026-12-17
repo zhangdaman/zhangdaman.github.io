@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:05:04.297Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T06:53:14.221Z",
+  "date": "2026-12-17",
   "aihot": {
     "ok": true,
     "items": [
@@ -130,125 +130,126 @@
     "ok": true,
     "items": [
       {
-        "handle": "thsottiaux",
-        "name": "Thibault Sottiaux",
-        "bio": "Codex & ChatGPT @OpenAI",
-        "text": "Skydive + GPT-6.3 Astra in persistent mode",
-        "url": "https://x.com/thsottiaux/status/2132943121143239029",
-        "createdAt": "2026-12-15T20:57:22.000Z",
-        "engagement": 8495,
-        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe",
+        "url": "https://x.com/sama/status/2133329653511401622",
+        "createdAt": "2026-12-16T22:33:19.000Z",
+        "engagement": 15665,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
         "handle": "sama",
         "name": "Sam Altman",
         "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-        "text": "Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW",
-        "url": "https://x.com/sama/status/2132863679729144211",
-        "createdAt": "2026-12-15T15:41:42.000Z",
-        "engagement": 5647,
+        "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+        "url": "https://x.com/sama/status/2133338112294302061",
+        "createdAt": "2026-12-16T23:06:56.000Z",
+        "engagement": 14071,
         "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
         "handle": "claudeai",
         "name": "Claude",
         "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q",
-        "url": "https://x.com/claudeai/status/2132933995763511721",
-        "createdAt": "2026-12-15T20:21:07.000Z",
-        "engagement": 5135
+        "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans. We've also added new redlining capabilities in Word, and faster deck building in PowerPoint. Read more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
+        "url": "https://x.com/claudeai/status/2133249367868092649",
+        "createdAt": "2026-12-16T17:14:17.000Z",
+        "engagement": 8883
+      },
+      {
+        "handle": "bcherny",
+        "name": "Boris Cherny",
+        "bio": "Claude @anthropicai",
+        "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model wi",
+        "url": "https://x.com/bcherny/status/2133385146942529738",
+        "createdAt": "2026-12-17T02:13:50.000Z",
+        "engagement": 5494
       },
       {
         "handle": "claudeai",
         "name": "Claude",
         "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results. Access to the s",
-        "url": "https://x.com/claudeai/status/2132915468659052919",
-        "createdAt": "2026-12-15T19:07:30.000Z",
-        "engagement": 4489
+        "text": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support. Founder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+        "url": "https://x.com/claudeai/status/2133299265791316265",
+        "createdAt": "2026-12-16T20:32:34.000Z",
+        "engagement": 3681
       },
       {
         "handle": "trq212",
         "name": "Thariq",
         "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
-        "url": "https://x.com/trq212/status/2133000468104413515",
-        "createdAt": "2026-12-16T00:45:15.000Z",
-        "engagement": 3870,
+        "text": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc it doesn't have to be slop, bring y",
+        "url": "https://x.com/trq212/status/2133367730829152601",
+        "createdAt": "2026-12-17T01:04:37.000Z",
+        "engagement": 1763,
         "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
       },
       {
-        "handle": "amasad",
-        "name": "Amjad Masad",
-        "bio": "ceo @replit. civilizationist",
-        "text": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
-        "url": "https://x.com/amasad/status/2132865247400616144",
-        "createdAt": "2026-12-15T15:47:56.000Z",
-        "engagement": 3169,
-        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+        "handle": "sama",
+        "name": "Sam Altman",
+        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+        "text": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+        "url": "https://x.com/sama/status/2133338224638742597",
+        "createdAt": "2026-12-16T23:07:22.000Z",
+        "engagement": 1352,
+        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
       },
       {
-        "handle": "claudeai",
-        "name": "Claude",
-        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
-        "text": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales. Available on Team and Enterprise plans. https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi",
-        "url": "https://x.com/claudeai/status/2132962348159676551",
-        "createdAt": "2026-12-15T22:13:46.000Z",
-        "engagement": 2379
-      },
-      {
-        "handle": "joshwoodward",
-        "name": "Josh Woodward",
-        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”) Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without ",
-        "url": "https://x.com/joshwoodward/status/2132899782121365980",
-        "createdAt": "2026-12-15T18:05:10.000Z",
-        "engagement": 1013
-      },
-      {
-        "handle": "mattturck",
-        "name": "Matt Turck",
-        "bio": "VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-        "text": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
-        "url": "https://x.com/mattturck/status/2132889776088817790",
-        "createdAt": "2026-12-15T17:25:24.000Z",
-        "engagement": 567,
-        "textZh": "CEO：「我们现在已经有数以万计的 AI agent 在大规模生产环境跑着。」\nCTO：[图]"
-      },
-      {
-        "handle": "steipete",
-        "name": "Peter Steinberger",
-        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster t",
-        "text": "slick. https://t.co/QPFxEKaaGJ",
-        "url": "https://x.com/steipete/status/2132972106111762749",
-        "createdAt": "2026-12-15T22:52:33.000Z",
-        "engagement": 508,
-        "textZh": "我让 Codex 在我分心、需要我解除 block 时主动找我——偶尔就会听到它在跟我说话，感觉太酷了。比如发版流程涉及 npm 且被 1Password 锁着，它就会来找我。"
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "Current model meta IMO Astra 6.3 CEO and science researcher Gemini Neon software engineer Opus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+        "url": "https://x.com/garrytan/status/2133403410716312054",
+        "createdAt": "2026-12-17T03:26:24.000Z",
+        "engagement": 895,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       },
       {
         "handle": "joshwoodward",
         "name": "Josh Woodward",
         "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0",
-        "url": "https://x.com/joshwoodward/status/2132967719947633087",
-        "createdAt": "2026-12-15T22:35:07.000Z",
-        "engagement": 442
+        "text": "🎉 Now rolling out: Immersive Audio Overviews in Notebook Our biggest upgrade yet to our original podcast format: - add music and sound effects - add up to 10 hosts - define their roles (co-anchors, host+guest, etc) This is now available to Pro and Ultra users on mobile & web and",
+        "url": "https://x.com/joshwoodward/status/2133262953063534669",
+        "createdAt": "2026-12-16T18:08:16.000Z",
+        "engagement": 507
+      },
+      {
+        "handle": "danshipper",
+        "name": "Dan Shipper",
+        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+        "text": "VIBE SHIFT: When Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. but Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not being able to say ",
+        "url": "https://x.com/danshipper/status/2133336668480421945",
+        "createdAt": "2026-12-16T23:01:11.000Z",
+        "engagement": 361,
+        "textZh": "你不用每周七天连轴转——让一群 Codex 一直跑着 /goal 就行了。不过你大概还是会想这么干。"
+      },
+      {
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+        "url": "https://x.com/garrytan/status/2133334907284070621",
+        "createdAt": "2026-12-16T22:54:11.000Z",
+        "engagement": 306,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       },
       {
         "handle": "joshwoodward",
         "name": "Josh Woodward",
         "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-        "text": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
-        "url": "https://x.com/joshwoodward/status/2133035614996185445",
-        "createdAt": "2026-12-16T03:04:55.000Z",
-        "engagement": 347
+        "text": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+        "url": "https://x.com/joshwoodward/status/2133435077417943283",
+        "createdAt": "2026-12-17T05:32:14.000Z",
+        "engagement": 283
       }
     ],
     "podcast": {
       "name": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
       "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-15T21:51:03.000Z"
+      "publishedAt": "2026-12-17T02:22:56.000Z"
     }
   },
   "builderpulse": {
@@ -273,6 +274,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2026-12-17",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-12-16",
       "aihotCount": 15,
@@ -305,12 +312,6 @@
     },
     {
       "date": "2026-12-09",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-12-08",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
