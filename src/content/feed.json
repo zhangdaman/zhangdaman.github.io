@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:53:14.221Z",
-  "date": "2026-12-17",
+  "generatedAt": "2026-12-18T06:15:23.906Z",
+  "date": "2026-12-18",
   "aihot": {
     "ok": true,
     "items": [
@@ -275,6 +275,12 @@
   },
   "archive": [
     {
+      "date": "2026-12-18",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
+    {
       "date": "2026-12-17",
       "aihotCount": 15,
       "buildersCount": 12,
@@ -306,12 +312,6 @@
     },
     {
       "date": "2026-12-10",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-12-09",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
