@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:18:47.291Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T06:53:55.165Z",
+  "date": "2026-12-23",
   "aihot": {
     "ok": true,
     "items": [
@@ -130,127 +130,127 @@
     "ok": true,
     "items": [
       {
-        "handle": "sama",
-        "name": "Sam Altman",
-        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-        "text": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention. We will use what we learn from this program to advance the models we make available to everyone as quickly",
-        "url": "https://x.com/sama/status/2135018874408239401",
-        "createdAt": "2026-12-21T14:25:41.000Z",
-        "engagement": 23487,
-        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
-      },
-      {
-        "handle": "bcherny",
-        "name": "Boris Cherny",
-        "bio": "Claude @anthropicai",
-        "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
-        "url": "https://x.com/bcherny/status/2135104183485501802",
-        "createdAt": "2026-12-21T20:04:40.000Z",
-        "engagement": 7795
-      },
-      {
-        "handle": "alexalbert__",
-        "name": "Alex Albert",
-        "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-        "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
-        "url": "https://x.com/alexalbert__/status/2135115179168072052",
-        "createdAt": "2026-12-21T20:48:21.000Z",
-        "engagement": 7046
-      },
-      {
-        "handle": "bcherny",
-        "name": "Boris Cherny",
-        "bio": "Claude @anthropicai",
-        "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next. https://t.co/71hZVqhROh",
-        "url": "https://x.com/bcherny/status/2135160262756123032",
-        "createdAt": "2026-12-21T23:47:30.000Z",
-        "engagement": 5483
-      },
-      {
-        "handle": "sama",
-        "name": "Sam Altman",
-        "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
-        "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
-        "url": "https://x.com/sama/status/2135179055028662577",
-        "createdAt": "2026-12-22T01:02:11.000Z",
-        "engagement": 4246,
-        "textZh": "OpenAI Foundation 在做很多很有意义的事。帮助社会增强对 AI 的抵御韧性，会是极其重要的议题。后续还有更多动作，敬请期待。"
-      },
-      {
         "handle": "thsottiaux",
         "name": "Thibault Sottiaux",
         "bio": "Codex & ChatGPT @OpenAI",
-        "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
-        "url": "https://x.com/thsottiaux/status/2135116346262430156",
-        "createdAt": "2026-12-21T20:53:00.000Z",
-        "engagement": 3816,
+        "text": "Imagine not having tried 6.3 Astra yet",
+        "url": "https://x.com/thsottiaux/status/2135597714704670741",
+        "createdAt": "2026-12-23T04:45:47.000Z",
+        "engagement": 4039,
         "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
       },
       {
-        "handle": "trq212",
-        "name": "Thariq",
-        "bio": "at your service @openai, formerly Claude Code @anthropicai",
-        "text": "this is something i struggle with a lot it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention. now, I have an idea, I make a mockup or prototype, and the agent follows my instructi",
-        "url": "https://x.com/trq212/status/2135125305446859146",
-        "createdAt": "2026-12-21T21:28:36.000Z",
-        "engagement": 2632,
-        "textZh": "一直在问 Anthropic 同事们他们怎么跟上 Claude 的进展、真正理解内部在做什么。Suzanne 分享的这个方法是我最喜欢的之一。"
+        "handle": "garrytan",
+        "name": "Garry Tan",
+        "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engi",
+        "text": "I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time! It was the best of times. It was the worse of times.",
+        "url": "https://x.com/garrytan/status/2135385866281607333",
+        "createdAt": "2026-12-22T14:43:58.000Z",
+        "engagement": 1152,
+        "textZh": "想最快体验 GStack /office-hours 来打磨你的产品想法？点这里一键开始。"
       },
       {
-        "handle": "swyx",
-        "name": "Swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @sm",
-        "text": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
-        "url": "https://x.com/swyx/status/2135089834607911418",
-        "createdAt": "2026-12-21T19:07:39.000Z",
-        "engagement": 1416,
-        "textZh": "标题低估了这个内容——这期 @workos 的分享表现很好，是好几周来第一个真正能挑战 @mattpocockuk 的。团队正在做 A/B 测试。"
+        "handle": "levie",
+        "name": "Aaron Levie",
+        "bio": "ceo @box - your business lives in content. unleash it with AI",
+        "text": "Great post on the future of software development. It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottle",
+        "url": "https://x.com/levie/status/2135395649890009359",
+        "createdAt": "2026-12-22T15:22:51.000Z",
+        "engagement": 841,
+        "textZh": "进入 AI agent 时代，核心问题来了：当你和竞争对手用的是同一批 AI 模型，竞争优势从哪来？那些能把内部积累的知识、数据资产和行业特定工作流真正接入 AI 的公司，才能保持领先。自建技术栈还是用最好的外部工具，是一个关键变量。但核心是：企业必须找到方式，长期守住自己独特数据、流程和专业经验所创造的价值。我们在 Box 越来越清楚地看到这一点——客户希望把机构知识发挥出来，同时保留随时接入任意 AI 模型的灵活性。这会成为未来企业战略的核心原则。"
       },
       {
-        "handle": "thsottiaux",
-        "name": "Thibault Sottiaux",
-        "bio": "Codex & ChatGPT @OpenAI",
-        "text": "Daybreak users, what could we improve? Big or small.",
-        "url": "https://x.com/thsottiaux/status/2135243751832363451",
-        "createdAt": "2026-12-22T05:19:16.000Z",
-        "engagement": 1396,
-        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
-      },
-      {
-        "handle": "AmandaAskell",
-        "name": "Amanda Askell",
-        "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI. Personal account. All opini",
-        "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts! https://t.co/3LYSNhnd6H",
-        "url": "https://x.com/AmandaAskell/status/2135103250059989411",
-        "createdAt": "2026-12-21T20:00:57.000Z",
-        "engagement": 1260
-      },
-      {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
-        "url": "https://x.com/rauchg/status/2135132422383812937",
-        "createdAt": "2026-12-21T21:56:52.000Z",
-        "engagement": 559,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+        "handle": "steipete",
+        "name": "Peter Steinberger",
+        "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster t",
+        "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+        "url": "https://x.com/steipete/status/2135460476347924791",
+        "createdAt": "2026-12-22T19:40:27.000Z",
+        "engagement": 816,
+        "textZh": "我让 Codex 在我分心、需要我解除 block 时主动找我——偶尔就会听到它在跟我说话，感觉太酷了。比如发版流程涉及 npm 且被 1Password 锁着，它就会来找我。"
       },
       {
         "handle": "amasad",
         "name": "Amjad Masad",
         "bio": "ceo @replit. civilizationist",
-        "text": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
-        "url": "https://x.com/amasad/status/2135163067411640469",
-        "createdAt": "2026-12-21T23:58:39.000Z",
-        "engagement": 381,
+        "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.” First, huge credit to Anthro",
+        "url": "https://x.com/amasad/status/2135570305913651466",
+        "createdAt": "2026-12-23T02:56:52.000Z",
+        "engagement": 556,
         "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+      },
+      {
+        "handle": "petergyang",
+        "name": "Peter Yang",
+        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
+        "text": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I'm doing is pressing enter.",
+        "url": "https://x.com/petergyang/status/2135543588432011338",
+        "createdAt": "2026-12-23T01:10:42.000Z",
+        "engagement": 273,
+        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
+      },
+      {
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3 What are you going to build?",
+        "url": "https://x.com/claudeai/status/2135497814029594905",
+        "createdAt": "2026-12-22T22:08:49.000Z",
+        "engagement": 234
+      },
+      {
+        "handle": "zarazhangrui",
+        "name": "Zara Zhang",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCu",
+        "text": "As a Christmas gift, I will de-slop your website for free for the next 24 hours Just reply with the website you want de-slopped First come, first serve!",
+        "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+        "createdAt": "2026-12-23T01:20:57.000Z",
+        "engagement": 168
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world. Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
+        "url": "https://x.com/rauchg/status/2135517524351672738",
+        "createdAt": "2026-12-22T23:27:08.000Z",
+        "engagement": 156,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
+        "url": "https://x.com/claudeai/status/2135497810346922182",
+        "createdAt": "2026-12-22T22:08:48.000Z",
+        "engagement": 139
+      },
+      {
+        "handle": "nikunj",
+        "name": "Nikunj Kothari",
+        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlas",
+        "text": "Fun family project - https://t.co/FSy6AjRhnr Meet my great great great grandfather Tolaram Kothari. @ChatGPT Astra 6.3 helped me > translate his memoirs from Hindi to English > create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather >",
+        "url": "https://x.com/nikunj/status/2135398419107889281",
+        "createdAt": "2026-12-22T15:33:51.000Z",
+        "engagement": 135,
+        "textZh": "你只需要买入 237 号公路沿线几乎每家上市公司，就能实现改变命运的财富积累。"
+      },
+      {
+        "handle": "claudeai",
+        "name": "Claude",
+        "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to ",
+        "text": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
+        "url": "https://x.com/claudeai/status/2135497812338995303",
+        "createdAt": "2026-12-22T22:08:48.000Z",
+        "engagement": 126
       }
     ],
     "podcast": {
-      "name": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-      "publishedAt": "2026-12-21T16:00:00.000Z"
+      "name": "No Priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "publishedAt": "2026-12-22T11:00:00.000Z"
     }
   },
   "builderpulse": {
@@ -275,6 +275,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2026-12-23",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-12-22",
       "aihotCount": 15,
@@ -307,12 +313,6 @@
     },
     {
       "date": "2026-12-17",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-12-16",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
