@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:42:43.759Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T07:52:38.683Z",
+  "date": "2027-01-01",
   "aihot": {
     "ok": true,
     "items": [
@@ -133,127 +133,125 @@
         "handle": "thsottiaux",
         "name": "Thibault Sottiaux",
         "bio": "Codex & ChatGPT @OpenAI",
-        "text": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of",
-        "url": "https://x.com/thsottiaux/status/2138488687654748540",
-        "createdAt": "2026-12-31T04:13:28.000Z",
-        "engagement": 30363,
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "createdAt": "2027-01-01T01:10:43.000Z",
+        "engagement": 26310,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "5pm PST",
+        "url": "https://x.com/thsottiaux/status/2138759663550452084",
+        "createdAt": "2026-12-31T22:10:14.000Z",
+        "engagement": 16446,
+        "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
+      },
+      {
+        "handle": "thsottiaux",
+        "name": "Thibault Sottiaux",
+        "bio": "Codex & ChatGPT @OpenAI",
+        "text": "On https://t.co/zSr65Ut903 First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well. Now, about the Git diffs. I just we",
+        "url": "https://x.com/thsottiaux/status/2138705110570336332",
+        "createdAt": "2026-12-31T18:33:28.000Z",
+        "engagement": 12545,
         "textZh": "我们该把 Codex 改名叫 ChadGPT 吗？"
       },
       {
         "handle": "amasad",
         "name": "Amjad Masad",
         "bio": "ceo @replit. civilizationist",
-        "text": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear. This is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human ",
-        "url": "https://x.com/amasad/status/2138187559565971732",
-        "createdAt": "2026-12-30T08:16:54.000Z",
-        "engagement": 2803,
+        "text": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them. Suddenly I understood how some of our politicians think.",
+        "url": "https://x.com/amasad/status/2138763898761490819",
+        "createdAt": "2026-12-31T22:27:04.000Z",
+        "engagement": 5776,
         "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
-        "handle": "petergyang",
-        "name": "Peter Yang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
-        "text": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already). It's also great to have an HBO show that I can watch with my kids.",
-        "url": "https://x.com/petergyang/status/2138460521330598397",
-        "createdAt": "2026-12-31T02:21:33.000Z",
-        "engagement": 1321,
-        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
+        "handle": "joshwoodward",
+        "name": "Josh Woodward",
+        "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+        "text": "Happy New Year! https://t.co/gNdUzfJ6Du",
+        "url": "https://x.com/joshwoodward/status/2138744417746125163",
+        "createdAt": "2026-12-31T21:09:39.000Z",
+        "engagement": 3084
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it. This feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6",
+        "url": "https://x.com/rauchg/status/2138769433577611699",
+        "createdAt": "2026-12-31T22:49:04.000Z",
+        "engagement": 2753,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "amasad",
+        "name": "Amjad Masad",
+        "bio": "ceo @replit. civilizationist",
+        "text": "US open-weights FTW! https://t.co/bi4bUSEowP",
+        "url": "https://x.com/amasad/status/2138704288365101503",
+        "createdAt": "2026-12-31T18:30:12.000Z",
+        "engagement": 1339,
+        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
+      },
+      {
+        "handle": "amasad",
+        "name": "Amjad Masad",
+        "bio": "ceo @replit. civilizationist",
+        "text": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
+        "url": "https://x.com/amasad/status/2138832658750939422",
+        "createdAt": "2027-01-01T03:00:18.000Z",
+        "engagement": 1009,
+        "textZh": "一句 prompt 搞定一整套生意：网站、移动 App、变现方案、Delaware 注册公司——全流程，免费开始。"
       },
       {
         "handle": "levie",
         "name": "Aaron Levie",
         "bio": "ceo @box - your business lives in content. unleash it with AI",
-        "text": "It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. The majority of the time you spend coding is not on the glamorous parts that are about so",
-        "url": "https://x.com/levie/status/2138161568659677228",
-        "createdAt": "2026-12-30T06:33:37.000Z",
-        "engagement": 471,
+        "text": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027: Cybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents a",
+        "url": "https://x.com/levie/status/2138684821333537222",
+        "createdAt": "2026-12-31T17:12:50.000Z",
+        "engagement": 661,
         "textZh": "进入 AI agent 时代，核心问题来了：当你和竞争对手用的是同一批 AI 模型，竞争优势从哪来？那些能把内部积累的知识、数据资产和行业特定工作流真正接入 AI 的公司，才能保持领先。自建技术栈还是用最好的外部工具，是一个关键变量。但核心是：企业必须找到方式，长期守住自己独特数据、流程和专业经验所创造的价值。我们在 Box 越来越清楚地看到这一点——客户希望把机构知识发挥出来，同时保留随时接入任意 AI 模型的灵活性。这会成为未来企业战略的核心原则。"
-      },
-      {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
-        "url": "https://x.com/rauchg/status/2138454083388518872",
-        "createdAt": "2026-12-31T01:55:58.000Z",
-        "engagement": 299,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
-      },
-      {
-        "handle": "nikunj",
-        "name": "Nikunj Kothari",
-        "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlas",
-        "text": "See you next time Udaipur. Thankful to get the chance to have the four generations together 👋 https://t.co/zbgFGA1UGT",
-        "url": "https://x.com/nikunj/status/2138301538154291267",
-        "createdAt": "2026-12-30T15:49:49.000Z",
-        "engagement": 226,
-        "textZh": "你只需要买入 237 号公路沿线几乎每家上市公司，就能实现改变命运的财富积累。"
-      },
-      {
-        "handle": "swyx",
-        "name": "Swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AI",
-        "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*? i can't believe you guys want to believe so hard that you buy that bullshi",
-        "url": "https://x.com/swyx/status/2138456364330443216",
-        "createdAt": "2026-12-31T02:05:02.000Z",
-        "engagement": 218,
-        "textZh": "标题低估了这个内容——这期 @workos 的分享表现很好，是好几周来第一个真正能挑战 @mattpocockuk 的。团队正在做 A/B 测试。"
-      },
-      {
-        "handle": "rauchg",
-        "name": "Guillermo Rauch",
-        "bio": "@vercel CEO",
-        "text": "Each grain of sand is a merged PR. 2026 saw a massive acceleration. 2027 will be even faster. https://t.co/iB97ZKO3Ls",
-        "url": "https://x.com/rauchg/status/2138451554386813098",
-        "createdAt": "2026-12-31T01:45:55.000Z",
-        "engagement": 211,
-        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
-      },
-      {
-        "handle": "petergyang",
-        "name": "Peter Yang",
-        "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides a",
-        "text": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think. I think most people prefer an AI with good enough intelligence and an amazing personality.",
-        "url": "https://x.com/petergyang/status/2138443332359700723",
-        "createdAt": "2026-12-31T01:13:15.000Z",
-        "engagement": 80,
-        "textZh": "我用得最多的技能，没有之一，哈哈哈。"
-      },
-      {
-        "handle": "swyx",
-        "name": "Swyx",
-        "bio": "achieve ambition with intentionality, intensity, integrity & insanity. affiliations: - @AI",
-        "text": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering: • Evals • Graphs • Security • Frontier AI • Sovereign AI • Context (MCP) • Outcome Engines • Verifiable Systems • System One models • Product Engineering • Technical Leadership CFP cl",
-        "url": "https://x.com/swyx/status/2138431656059109403",
-        "createdAt": "2026-12-31T00:26:51.000Z",
-        "engagement": 78,
-        "textZh": "标题低估了这个内容——这期 @workos 的分享表现很好，是好几周来第一个真正能挑战 @mattpocockuk 的。团队正在做 A/B 测试。"
-      },
-      {
-        "handle": "danshipper",
-        "name": "Dan Shipper",
-        "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-        "text": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's case for 2026 as the year of agent-native software 9:22 AI subscriptions as the new phone data plan 11:24 The Cursor prediction Dan got wrong ",
-        "url": "https://x.com/danshipper/status/2138273921585774879",
-        "createdAt": "2026-12-30T14:00:04.000Z",
-        "engagement": 48,
-        "textZh": "你不用每周七天连轴转——让一群 Codex 一直跑着 /goal 就行了。不过你大概还是会想这么干。"
       },
       {
         "handle": "zarazhangrui",
         "name": "Zara Zhang",
         "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCu",
-        "text": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
-        "url": "https://x.com/zarazhangrui/status/2138401350375633297",
-        "createdAt": "2026-12-30T22:26:26.000Z",
-        "engagement": 45
+        "text": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+        "url": "https://x.com/zarazhangrui/status/2138751899969245523",
+        "createdAt": "2026-12-31T21:39:23.000Z",
+        "engagement": 487
+      },
+      {
+        "handle": "rauchg",
+        "name": "Guillermo Rauch",
+        "bio": "@vercel CEO",
+        "text": "Incredible https://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
+        "url": "https://x.com/rauchg/status/2138801524147134531",
+        "createdAt": "2027-01-01T00:56:35.000Z",
+        "engagement": 249,
+        "textZh": "MiniMax M3 现在在 Next.js agent 评测榜上已经是开源模型第一名。紧跟 Opus 和 GPT-5，但价格便宜 10 倍（现在通过 ▲ AI Gateway 还能再便宜 20 倍！）。"
+      },
+      {
+        "handle": "zarazhangrui",
+        "name": "Zara Zhang",
+        "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCu",
+        "text": "Taste is a skill that can be cultivated through practice",
+        "url": "https://x.com/zarazhangrui/status/2138698515694109179",
+        "createdAt": "2026-12-31T18:07:15.000Z",
+        "engagement": 188
       }
     ],
     "podcast": {
       "name": "Latent Space",
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "url": "https://www.youtube.com/@LatentSpacePod",
-      "publishedAt": "2026-12-30T22:38:12.000Z"
+      "publishedAt": "2026-12-31T21:37:40.000Z"
     }
   },
   "builderpulse": {
@@ -278,6 +276,12 @@
     }
   },
   "archive": [
+    {
+      "date": "2027-01-01",
+      "aihotCount": 15,
+      "buildersCount": 12,
+      "bpBuild": ""
+    },
     {
       "date": "2026-12-31",
       "aihotCount": 15,
@@ -310,12 +314,6 @@
     },
     {
       "date": "2026-12-26",
-      "aihotCount": 15,
-      "buildersCount": 12,
-      "bpBuild": ""
-    },
-    {
-      "date": "2026-12-25",
       "aihotCount": 15,
       "buildersCount": 12,
       "bpBuild": ""
